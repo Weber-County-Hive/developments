@@ -36,6 +36,20 @@ const DEVELOPMENTS = [
     updated: "Oct 26, 2026"
   },
   {
+    id: "hooper-crossing",
+    name: "Hooper Crossing (Smith's)",
+    city: "Hooper",
+    lat: 41.1660, lng: -112.0957,
+    acres: "about 52",
+    units: "96 homes told to the county; up to 125 reported in the city approval",
+    stage: "approved",
+    status: "City Council approved 3–2 Sept. 17, 2026; county tax request heard Dec. 21, 2026, no vote",
+    summary: "A Smith's-anchored center with applicant J. Stuart Adams, the Utah Senate president. Hooper asked the county for half its tax growth on the site for 15 years, up to $967,000.",
+    link: "hooper-crossing.html",
+    plain: true,
+    updated: "Dec 23, 2026"
+  },
+  {
     id: "nordic",
     name: "Nordic Valley (Nordic Village PIDs)",
     city: "Ogden Valley",

@@ -31,6 +31,16 @@ var HBX = {
       "callNumber": "DV 100.04",
       "slug": "pleasant-plains-plain",
       "name": "Pleasant Plains, in Plain Words"
+    },
+    {
+      "callNumber": "DV 100.05",
+      "slug": "hooper-crossing",
+      "name": "Hooper Crossing: Who Asked, Who Pays, Who Decides"
+    },
+    {
+      "callNumber": "DV 100.06",
+      "slug": "hooper-crossing-plain",
+      "name": "Hooper Crossing, in Plain Words"
     }
   ],
   "shelves": {

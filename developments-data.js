@@ -50,6 +50,20 @@ const DEVELOPMENTS = [
     updated: "Dec 23, 2026"
   },
   {
+    id: "west-weber-ground",
+    name: "West Weber homes: who checks the ground? (10 subdivisions)",
+    city: "West Weber, West Warren and Taylor (unincorporated)",
+    lat: 41.2364, lng: -112.0760,
+    acres: "",
+    units: "10 subdivisions",
+    stage: "building",
+    status: "Records request 26-3207 filed Dec. 29, 2026; answer due about Jan. 13, 2027",
+    summary: "The state rates the area high for liquefaction. County code requires a study for stores and factories, not for home subdivisions, and calls for a recorded notice instead.",
+    link: "west-weber-ground.html",
+    plain: true,
+    updated: "Dec 29, 2026"
+  },
+  {
     id: "nordic",
     name: "Nordic Valley (Nordic Village PIDs)",
     city: "Ogden Valley",

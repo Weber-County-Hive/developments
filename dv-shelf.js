@@ -41,6 +41,16 @@ var HBX = {
       "callNumber": "DV 100.06",
       "slug": "hooper-crossing-plain",
       "name": "Hooper Crossing, in Plain Words"
+    },
+    {
+      "callNumber": "DV 100.07",
+      "slug": "west-weber-ground",
+      "name": "Who Checks the Ground Under West Weber's New Homes?"
+    },
+    {
+      "callNumber": "DV 100.08",
+      "slug": "west-weber-ground-plain",
+      "name": "Who Checks the Ground, in Plain Words"
     }
   ],
   "shelves": {

@@ -15,7 +15,7 @@ var HBX = {
     {
       "callNumber": "DV 100.01",
       "slug": "altura",
-      "name": "Altura: Up to 1,637 Proposed Housing Units (North Ogden)"
+      "name": "Altura: Up to 1,531 Proposed Housing Units (North Ogden)"
     },
     {
       "callNumber": "DV 100.02",

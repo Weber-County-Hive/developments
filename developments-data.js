@@ -13,13 +13,13 @@ const DEVELOPMENTS = [
     city: "North Ogden",
     lat: 41.3340, lng: -111.9500,
     acres: "about 500",
-    units: "up to 1,637 proposed",
+    units: "up to 1,531 proposed",
     stage: "proposed",
-    status: "Tabled by the Planning Commission Sept. 16, 2026; annexation protest deadline Oct. 23, 2026",
-    summary: "Marriott family land on the Ben Lomond foothills. 1,249 single-family homes and 388 condos or townhomes proposed, with 209 acres to be annexed from the county.",
+    status: "Planning Commission recommended it 6 to 1 on Nov. 4, 2026; City Council decides next, January 2027 at the earliest",
+    summary: "Marriott family land on the Ben Lomond foothills. Up to 1,531 homes proposed, including 226 townhomes and 140 multifamily units, down from 1,637, with 209 acres to be annexed from the county.",
     link: "altura.html",
     plain: true,
-    updated: "Oct 22, 2026"
+    updated: "Dec 30, 2026"
   },
   {
     id: "pleasant-plains",

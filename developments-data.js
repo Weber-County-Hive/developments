@@ -64,6 +64,20 @@ const DEVELOPMENTS = [
     updated: "Dec 29, 2026"
   },
   {
+    id: "county-tax-growth",
+    name: "Who asked Weber County to share its tax growth? (countywide)",
+    city: "Weber County",
+    lat: 41.2212, lng: -111.9703,
+    acres: "",
+    units: "11 answers since 2023",
+    stage: "financing",
+    status: "Up to about $51.3 million of the county's tax growth in eight deals; one request turned down Nov. 16, 2026",
+    summary: "Who asked, what they got, how the county voted, and the Riverdale deal that passed after both county votes were no. The pin marks the county's offices in Ogden.",
+    link: "county-tax-growth.html",
+    plain: true,
+    updated: "Jan 1, 2027"
+  },
+  {
     id: "nordic",
     name: "Nordic Valley (Nordic Village PIDs)",
     city: "Ogden Valley",

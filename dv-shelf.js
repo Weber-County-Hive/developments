@@ -51,7 +51,9 @@ var HBX = {
       "callNumber": "DV 100.08",
       "slug": "west-weber-ground-plain",
       "name": "Who Checks the Ground, in Plain Words"
-    }
+    },
+    {"callNumber": "DV 100.09","slug": "county-tax-growth","name": "Who Asked Weber County to Share Its Tax Growth?"},
+    {"callNumber": "DV 100.10","slug": "county-tax-growth-plain","name": "County Tax Growth, in Plain Words"}
   ],
   "shelves": {
     "000": "Start here",
